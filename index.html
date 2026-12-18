@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loveleen Anand — Senior Product Designer</title>
+<meta name="description" content="Portfolio of Loveleen Anand, Senior Product Designer at Motilal Oswal — fintech, B2B and AI product design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/theme/theme.css">
+<link rel="stylesheet" href="assets/css/theme/components.css">
+<link rel="stylesheet" href="assets/css/pages/home.css">
+</head>
+<body>
+<!-- View shell. Content comes from src/models via src/viewmodels; rendering lives in src/views. -->
+
+<div id="prog" aria-hidden="true"></div>
+
+<nav class="top" aria-label="Primary">
+<div class="wrap">
+<a class="logo" data-action="navigate" data-page="work" href="#work">Loveleen<span>.</span></a>
+<div class="navl">
+<a class="nav-link" data-action="navigate" data-page="work" href="#work">Work</a>
+<a class="nav-link" data-action="navigate" data-page="about" href="#about">About</a>
+<a class="nav-link" data-action="navigate" data-page="resume" href="#resume">Resume</a>
+<a class="cta" data-bind="email-link" href="#">Let's talk</a>
+</div>
+</div>
+</nav>
+
+<!-- ═══════════════ WORK ═══════════════ -->
+<main id="work" class="page active">
+<header id="top" class="hero home-hero">
+<svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 0c3 26 10 38 50 50-40 12-47 24-50 50-3-26-10-38-50-50C40 38 47 26 50 0z"/></svg>
+<div class="wrap">
+<div class="hero-grid">
+<div class="hero-left">
+<div class="hero-img-wrap rv">
+<div class="hero-img-glow"></div>
+<div class="hero-img-frame"><img data-bind="hero-photo" src="" alt=""></div>
+<div class="hero-img-tag" data-bind="hero-title"></div>
+</div>
+</div>
+<div class="hero-right">
+<h1 id="heroHeading" data-bind="hero-heading"></h1>
+<p class="hero-intro" data-bind="hero-sub"></p>
+</div>
+</div>
+<div class="meta rv" data-bind="hero-meta"></div>
+</div>
+</header>
+
+<div style="overflow:hidden;padding:24px 0"><div class="mq" aria-hidden="true"><div class="mq-t" id="mq"></div></div></div>
+
+<section id="selected-work" class="sec" aria-labelledby="w1">
+<div class="wrap">
+<div class="shead">
+<div class="rv"><p class="eyebrow" data-bind="work-period"></p><h2 id="w1">Selected <span class="it">work.</span></h2></div>
+<p class="lede rv d2">Fintech platforms designed end to end — from wealth apps for HNIs to research desks, trading panels and AI assistants.</p>
+</div>
+<div class="cases" data-bind="case-list"></div>
+</div>
+</section>
+
+<footer class="foot" data-bind="contact"></footer>
+</main>
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<main id="about" class="page">
+<section class="about-hero" aria-label="Photos">
+<div class="photo-collage" id="photoCollage" data-bind="collage"></div>
+</section>
+<section class="about-body" aria-labelledby="a2">
+<p class="eyebrow rv">About me</p>
+<h2 id="a2" class="rv d1">A little about <span class="it">me.</span></h2>
+<div class="rv d2" data-bind="about-body"></div>
+</section>
+<footer class="foot" data-bind="contact"></footer>
+</main>
+
+<!-- ═══════════════ RESUME ═══════════════ -->
+<main id="resume" class="page">
+<section class="sec" aria-labelledby="r1">
+<div class="wrap">
+<div class="shead">
+<div class="rv"><p class="eyebrow">Resume</p><h2 id="r1">Experience &amp; <span class="it">education.</span></h2></div>
+<div class="rv d2">
+<p class="lede">5+ years designing fintech products, now leading a team of 7 designers at Motilal Oswal.</p>
+<div class="resume-actions"><button class="btn p" type="button" data-action="download-resume" data-bind="pdf-btn">↓ Download Resume</button></div>
+</div>
+</div>
+<div class="resume-card rv" id="resumeCard" data-bind="resume"></div>
+</div>
+</section>
+
+<footer class="foot" data-bind="contact" data-download="pdf"></footer>
+</main>
+
+<!-- Vendor -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<!-- Core -->
+<script src="src/core/namespace.js"></script>
+<script src="src/core/observable.js"></script>
+<script src="src/core/page-effects.js"></script>
+<!-- Models -->
+<script src="src/models/profile.model.js"></script>
+<script src="src/models/case-studies.model.js"></script>
+<!-- Services -->
+<script src="src/services/resume-pdf.service.js"></script>
+<!-- ViewModels -->
+<script src="src/viewmodels/home.viewmodel.js"></script>
+<!-- Views -->
+<script src="src/views/home.templates.js"></script>
+<script src="src/views/home.view.js"></script>
+<!-- Bootstrap -->
+<script src="src/app.js"></script>
+</body>
+</html>

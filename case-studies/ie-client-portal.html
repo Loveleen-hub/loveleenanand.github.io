@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IE Client Portal — Case Study · Loveleen Anand</title>
+<meta name="description" content="Client portal and internal CMS for Motilal Oswal Institutional Equities, designed solo across web and mobile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/theme/theme.css">
+<link rel="stylesheet" href="../assets/css/theme/components.css">
+</head>
+<body>
+
+<div id="prog" aria-hidden="true"></div>
+
+<nav class="top" aria-label="Primary">
+<div class="wrap">
+<a href="../index.html#selected-work" class="back-top"><span aria-hidden="true">←</span> Back to portfolio</a>
+<div class="navl"><a href="#brief">Brief</a><a href="#process">Process</a><a href="#system">System</a><a href="#screens">Screens</a><a href="#mobile">Mobile</a></div>
+</div>
+</nav>
+<header id="top" class="hero">
+<svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 0c3 26 10 38 50 50-40 12-47 24-50 50-3-26-10-38-50-50C40 38 47 26 50 0z"/></svg>
+<div class="wrap">
+<p class="pill"><i></i>Product Design Case Study · Institutional Equities</p>
+<h1><span class="ln"><span>A research</span></span><span class="ln"><span>desk for <span class="it">350</span></span></span><span class="ln"><span><span class="it">companies,</span> built</span></span><span class="ln g"><span>from nothing.</span></span></h1>
+<div class="hero-row">
+<p class="hero-sub rv">Motilal Oswal's Institutional Equities business ran entirely on email. I designed — end to end, alone, across web and mobile — the client portal and internal CMS that replaced it.</p>
+</div>
+<div class="hero-shot rv d2"><div class="bframe"><div class="bar"><i></i><i></i><i></i><span>portal.motilaloswal.com/dashboard</span></div><img src="../assets/images/case-studies/ie-client-portal/dashboard-latest-reports-view.jpg" alt="IE Client Portal — Dashboard"></div></div>
+<div class="meta rv">
+<div><p class="l">Role</p><p class="v">Lead Product Designer, solo</p></div>
+<div><p class="l">Scope</p><p class="v">Client Portal + Internal CMS</p></div>
+<div><p class="l">Platforms</p><p class="v">Web &amp; Mobile, Figma → HTML</p></div>
+<div><p class="l">Client</p><p class="v">Motilal Oswal Financial Services</p></div>
+</div>
+</div>
+</header>
+
+<div style="overflow:hidden;padding:24px 0"><div class="mq" aria-hidden="true"><div class="mq-t" id="mq"></div></div></div>
+
+<!-- 01 BRIEF -->
+<section id="brief" class="sec" aria-labelledby="s1">
+<div class="wrap">
+<div class="shead">
+<div class="rv"><p class="eyebrow">01 — The Brief</p><h2 id="s1">No digital <span class="it">front door.</span></h2></div>
+<div class="prose rv d2">
+<p><b>Institutional Equities had no digital front door.</b> Every research note — sector calls, rating changes, earnings previews — went out over email, batched, delayed, and impossible to search once it landed in someone's inbox. A fund manager who missed the email missed the call.</p>
+<p>Meanwhile every serious competitor — <b>Kotak, Axis, IIFL</b> — already had a client portal doing this properly.</p>
+<div class="chips"><span>Kotak Institutional Equities</span><span>Axis Capital</span><span>IIFL Institutional</span></div>
+</div>
+</div>
+<p class="section-sub rv">Who it's for</p>
+<ul class="ic" style="margin-top:28px">
+<li class="rv"><p class="tg">External</p><h3>Fund Managers &amp; CIOs</h3><p class="ds">Institutional investors who already trade on Bloomberg for price — they don't need another terminal. They need MOSL's research the moment it's ready, organised the way they already think about sectors and coverage.</p></li>
+<li class="rv"><p class="tg">Internal</p><h3>Production &amp; Sales Admin teams</h3><p class="ds">The people who'd actually be uploading 20+ analysts' worth of PDFs, valuation sheets and event listings every single day — through a companion CMS with AD SSO, drag-drop uploads, and an AI-assisted metadata reader.</p></li>
+</ul>
+</div>
+</section>
+
+<!-- OBJECTIVE -->
+<section id="objective" class="lead" aria-labelledby="s1b">
+<div class="wrap">
+<p class="when rv">The Objective</p>
+<h3 id="s1b" class="rv d1">Zero email<br>queue.</h3>
+<p class="lp rv d2">Design a self-service research hub that goes live the moment a PDF is uploaded — <strong>zero email queue</strong> — with a searchable historical archive spanning <strong>350+ companies across 27 sectors</strong>, direct analyst access, and enough structure underneath that a small engineering team could ship it in <strong>two months</strong> without touching a single existing compliance or authoring workflow.</p>
+<div class="stats rv d3" style="margin-top:56px;border-color:#09090B;grid-template-columns:repeat(4,minmax(0,1fr))">
+<div style="border-color:#09090B"><b style="color:#09090B">350+</b><span style="color:#2A2413">Companies covered</span></div>
+<div style="border-color:#09090B"><b style="color:#09090B">27</b><span style="color:#2A2413">Sectors</span></div>
+<div style="border-color:#09090B"><b style="color:#09090B">20+</b><span style="color:#2A2413">Analysts publishing</span></div>
+<div style="border-color:#09090B"><b style="color:#09090B">8 wks</b><span style="color:#2A2413">Engineering timeline</span></div>
+</div>
+</div>
+</section>
+
+<!-- 02 PROCESS -->
+<section id="process" class="init" aria-labelledby="s2">
+<div class="bn" aria-hidden="true">02</div>
+<div class="wrap">
+<div class="ih">
+<div class="rv"><p class="eyebrow">02 — Process</p><h2 id="s2">How it came <span class="it" style="color:var(--gold)">together.</span></h2></div>
+</div>
+<div class="ib">
+<ol class="steps">
+<li class="st rv"><span class="sn" aria-hidden="true">1</span><div><p class="sl">Mapping the actual research workflow</p><p class="sp">Before drawing anything, I traced how a report actually moves today — analyst writes, compliance clears, production emails a PDF to a distribution list — to find exactly where the portal needed to intercept that flow without disrupting it.</p></div></li>
+<li class="st rv"><span class="sn" aria-hidden="true">2</span><div><p class="sl">Building the design system from the brand up</p><p class="sp">MOSL's identity is navy and gold with a classic wordmark — so the system had to feel like an extension of that, not a generic SaaS dashboard. I paired a serif display face (for the voice of the brand) with a clean grotesque for data-density, plus a badge language for ratings that had to read instantly: Buy, Sell, Neutral, Upgrade, Downgrade, at a glance, in a scannable list of hundreds of rows.</p></div></li>
+<li class="st rv"><span class="sn" aria-hidden="true">3</span><div><p class="sl">Designing every screen, web and mobile, in Figma</p><p class="sp">Dual-mode login (OTP or password), the research dashboard with its Rating Changes engine, sector deep-dives with valuation tables, company profiles, the Ask MO analyst directory, products archive, events calendar — plus the entire internal CMS: upload forms, masters, the client-approval queue. Solo, across both breakpoints.</p></div></li>
+<li class="st rv"><span class="sn" aria-hidden="true">4</span><div><p class="sl">Converting the vision into functioning HTML</p><p class="sp">Static frames don't answer engineering's questions. I built the designs out as real, interactive HTML/CSS/JS prototypes — the exact ones referenced throughout the PRD's technical walkthrough — so the 4-person build team could scope real data models against a thing that actually clicked, filtered, and paginated.</p></div></li>
+</ol>
+<div class="stage rv d2" style="padding:clamp(20px,3vw,36px)"><div class="bframe" style="width:100%"><div class="bar"><i></i><i></i><i></i><span>portal.motilaloswal.com/sectors</span></div><div class="view"><img src="../assets/images/case-studies/ie-client-portal/sectors-valuation-table-and-related-content.jpg" alt="Sectors — valuation table and related content"></div></div></div>
+</div>
+</div>
+</section>
+
+<!-- 03 SYSTEM -->
+<section id="system" class="sec" aria-labelledby="s3">
+<div class="wrap">
+<div class="shead">
+<div class="rv"><p class="eyebrow">03 — The Design System</p><h2 id="s3">Legible before <span class="it">it's read.</span></h2></div>
+<p class="lede rv d2">A rating has to be legible before it's read — so every state got its own tint-and-text pairing, tested against long scanning sessions rather than single glances.</p>
+</div>
+<div class="split">
+<div class="rv">
+<div class="sw">
+<div><div class="chip" style="background:#2B2E8C"></div><p class="nm">Indigo</p><p class="hex">#2B2E8C</p></div>
+<div><div class="chip" style="background:#FAAD19"></div><p class="nm">Gold</p><p class="hex">#FAAD19</p></div>
+<div><div class="chip" style="background:#F6F6FB"></div><p class="nm">Paper</p><p class="hex">#F6F6FB</p></div>
+<div><div class="chip" style="background:#EAEAF8"></div><p class="nm">Lavender</p><p class="hex">#EAEAF8</p></div>
+</div>
+<div class="sw">
+<div><div class="chip" style="background:#E7F8F0"></div><p class="nm">Buy</p><p class="hex">#1E7E4E</p></div>
+<div><div class="chip" style="background:#FDEBF1"></div><p class="nm">Sell</p><p class="hex">#C0355F</p></div>
+<div><div class="chip" style="background:#FDF1E0"></div><p class="nm">Neutral</p><p class="hex">#B26A1F</p></div>
+<div><div class="chip" style="background:#DFF1FF"></div><p class="nm">Info</p><p class="hex">#1D6FA8</p></div>
+</div>
+<div class="badges"><span style="background:#E7F8F0;color:#1E7E4E">Buy</span><span style="background:#FDEBF1;color:#C0355F">Sell</span><span style="background:#FDF1E0;color:#B26A1F">Neutral</span><span style="background:#DFF1FF;color:#1D6FA8">Upgrade</span></div>
+</div>
+<div class="rv d2">
+<div class="spec"><p class="l">Display — Playfair Display</p><p class="big">Let's Deep Dive into Sectors!</p><p class="body">Warm, classic, a little editorial — carrying the brand's century-old confidence into a modern interface.</p></div>
+<div class="spec"><p class="l">Body — Inter</p><p class="body" style="font-size:18px;color:var(--ink)">Maruti Suzuki — Upgrade to BUY. PAT of ₹17,420 Cr beats estimate by 3%.</p></div>
+<div class="spec"><p class="l">Data — JetBrains Mono</p><p class="mono">TP ₹1,450 → ₹1,850  ▲ 9.6%</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 04 SCREENS -->
+<section id="screens" class="init" aria-labelledby="s4">
+<div class="bn" aria-hidden="true">04</div>
+<div class="wrap">
+<div class="ih">
+<div class="rv"><p class="eyebrow">04 — The Screens</p><h2 id="s4">Every screen, <span class="it" style="color:var(--gold)">web first.</span></h2><p class="lede">Scroll inside any tall screen, or click it to view full size.</p></div>
+</div>
+
+<div class="shot-head rv"><h3>Sign-in — dual-mode by design</h3><p>Institutional clients wanted password speed for daily use; first-timers needed OTP simplicity. Both live on one screen, one toggle.</p></div>
+<div class="shots c3">
+<figure class="rv"><div class="bframe"><div class="bar"><i></i><i></i><i></i><span>portal.motilaloswal.com/login</span></div><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/login-email-otp-entry.jpg" alt="Login — Email OTP entry"></div><figcaption>Email OTP — entry</figcaption></figure>
+<figure class="rv d1"><div class="bframe"><div class="bar"><i></i><i></i><i></i><span>portal.motilaloswal.com/login</span></div><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/login-otp-verification.jpg" alt="Login — OTP verification"></div><figcaption>OTP verification</figcaption></figure>
+<figure class="rv d2"><div class="bframe"><div class="bar"><i></i><i></i><i></i><span>portal.motilaloswal.com/login</span></div><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/login-password-mode.jpg" alt="Login — Password mode"></div><figcaption>Password mode</figcaption></figure>
+</div>
+
+<div class="shot-head rv"><h3>The Dashboard — command centre for a research day</h3><p>A live "Rating Changes" engine, a results calendar, and a filterable feed of every report — the screen an analyst-facing client opens first, every morning.</p></div>
+<div class="shots"><figure class="rv"><div class="bframe"><div class="bar"><i></i><i></i><i></i><span>portal.motilaloswal.com/dashboard</span></div><div class="view"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/dashboard-latest-reports-view.jpg" alt="Dashboard — Latest Reports view"></div></div><figcaption>Latest Reports view<small>Scroll inside the frame to see the full page.</small></figcaption></figure></div>
+
+<div class="shot-head rv"><h3>Morning India — the daily note, structured</h3><p>What used to be one long email became a scannable, dated, searchable feed — with every earlier issue still one click away.</p></div>
+<div class="shots"><figure class="rv"><div class="bframe"><div class="bar"><i></i><i></i><i></i><span>portal.motilaloswal.com/dashboard</span></div><div class="view"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/dashboard-morning-india-tab.jpg" alt="Dashboard — Morning India tab"></div></div><figcaption>Morning India tab, with Earlier Issues archive below</figcaption></figure></div>
+
+<div class="shot-head rv"><h3>Sector Deep Dive — valuations at a glance</h3><p>PE, PB, ROE and analyst ratings for an entire sector, toggled against Growth Rates and Analyst Ratings lenses — with a direct line to the covering analyst from every row.</p></div>
+<div class="shots"><figure class="rv"><div class="bframe"><div class="bar"><i></i><i></i><i></i><span>portal.motilaloswal.com/sectors</span></div><div class="view"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/sectors-valuation-table-and-related-content.jpg" alt="Sectors — valuation table and related content"></div></div><figcaption>Sectors — Valuations view, Automobiles selected</figcaption></figure></div>
+
+<div class="shots c2" style="margin-top:clamp(64px,7vw,110px)">
+<figure class="rv"><h3 style="font-size:clamp(26px,2.6vw,40px);margin-bottom:22px">Company Profile — HDFC Bank</h3><div class="bframe"><div class="bar"><i></i><i></i><i></i><span>portal.motilaloswal.com/stock/HDFCBANK</span></div><div class="view"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/stock-detail-page-for-hdfc-bank.jpg" alt="Stock detail page for HDFC Bank"></div></div><figcaption>Chart, financials and analyst coverage in one profile</figcaption></figure>
+<figure class="rv d2"><h3 style="font-size:clamp(26px,2.6vw,40px);margin-bottom:22px">Contact — your RM, always one tap away</h3><div class="bframe"><div class="bar"><i></i><i></i><i></i><span>portal.motilaloswal.com/contact</span></div><div class="view"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/contact-us-page-with-rm-details-and-mo-tower-illus.jpg" alt="Contact Us page with RM details and MO Tower illustration"></div></div><figcaption>Hand-drawn watercolor MO Tower illustration, painted for this screen</figcaption></figure>
+</div>
+
+<div class="shot-head rv"><h3>Products — the whole research archive, indexed</h3><p>Wealth Creation Study, Strategy notes, Model Portfolios — every flagship publication MOSL Research puts out, in one browsable shelf.</p></div>
+<div class="shots"><figure class="rv"><div class="bframe"><div class="bar"><i></i><i></i><i></i><span>portal.motilaloswal.com/products</span></div><div class="view"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/products-reports-archives-listing.jpg" alt="Products — Reports Archives listing"></div></div><figcaption>Reports Archives, filtered by category tabs</figcaption></figure></div>
+</div>
+</section>
+
+<!-- 05 MOBILE -->
+<section id="mobile" class="wall" style="padding-top:clamp(90px,10vw,150px)" aria-labelledby="s5">
+<div class="wrap wall-h">
+<div class="rv"><p class="eyebrow">05 — Delivered on Mobile Too</p><h3 id="s5" style="margin-top:18px">Research between <span class="it" style="color:var(--gold)">meetings.</span></h3><p style="max-width:720px">Fund managers check research between meetings, not just at a desk. Every screen in this system — onboarding, dashboard, sectors, feed, stock detail — was designed natively for mobile alongside the web build, not squeezed in after. Hover a screen to scroll through the full page; drag the strip to browse.</p></div>
+<div class="wall-nav rv d2"><button type="button" data-strip-prev="mob" aria-label="Previous screen">←</button><button type="button" data-strip-next="mob" aria-label="Next screen">→</button></div>
+</div>
+<div class="strip phone-strip" id="mob" tabindex="0" aria-label="Mobile screens">
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/onboarding-welcome.jpg" alt="Onboarding — Welcome"></div><figcaption><span class="grp">Onboarding</span>Welcome</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/onboarding-email-otp-entry.jpg" alt="Onboarding — Email OTP entry"></div><figcaption><span class="grp">Onboarding</span>Email OTP entry</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/onboarding-otp-verification.jpg" alt="Onboarding — OTP verification"></div><figcaption><span class="grp">Onboarding</span>OTP verification</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/dashboard-daily-research-hub.jpg" alt="Dashboard — Daily Research Hub"></div><figcaption><span class="grp">Dashboard</span>Daily Research Hub</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/dashboard-report-filters.jpg" alt="Dashboard — Report filters"></div><figcaption><span class="grp">Dashboard</span>Report filters</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/sectors-sector-deep-dive.jpg" alt="Sectors — Sector deep dive"></div><figcaption><span class="grp">Sectors</span>Sector deep dive</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/products-reports-archive.jpg" alt="Products — Reports archive"></div><figcaption><span class="grp">Products</span>Reports archive</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/my-feed-personalised-feed-setup.jpg" alt="My Feed — Personalised feed setup"></div><figcaption><span class="grp">My Feed</span>Personalised feed setup</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/my-feed-add-to-watchlist.jpg" alt="My Feed — Add to watchlist"></div><figcaption><span class="grp">My Feed</span>Add to watchlist</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/my-feed-watchlist.jpg" alt="My Feed — Watchlist"></div><figcaption><span class="grp">My Feed</span>Watchlist</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/events-corporate-events-calendar.jpg" alt="Events — Corporate events calendar"></div><figcaption><span class="grp">Events</span>Corporate events calendar</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/ie-client-portal/stock-detail-hdfc-bank-profile.jpg" alt="Stock Detail — HDFC Bank profile"></div><figcaption><span class="grp">Stock Detail</span>HDFC Bank profile</figcaption></figure>
+</div>
+</section>
+
+<footer class="foot">
+<div class="wrap">
+<p class="eyebrow rv"><span class="dot"></span>Closing thought</p>
+<h2 class="rv d1">Designed to disappear<br><span class="g">into the <span class="it">workflow.</span></span></h2>
+<p class="fp rv d2">The best compliment this portal can get is that nobody has to think about it — the report is just there, the moment it's ready, exactly where they'd look for it.</p>
+<div class="ctas rv d3">
+<a class="btn p" href="mailto:imla1112work@gmail.com">Let's talk · imla1112work@gmail.com</a>
+<a class="btn s" href="#top">Back to top</a>
+</div>
+<a class="next-cs rv" href="pwm-app-revamp.html"><div><p class="k">Next case study</p><p class="t">PWM App Revamp</p></div><span class="ar" aria-hidden="true">→</span></a>
+<p class="sig">— Loveleen · Lead Product Designer · IE Client Portal · Motilal Oswal Financial Services</p>
+</div>
+</footer>
+
+<script src="../src/core/namespace.js"></script>
+<script src="../src/core/page-effects.js"></script>
+<script src="../src/viewmodels/case-studies/ie-client-portal.viewmodel.js"></script>
+</body>
+</html>

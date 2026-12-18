@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PWM App Revamp — Case Study · Loveleen Anand</title>
+<meta name="description" content="Redesign of the Motilal Oswal Private Wealth app for HNIs and Ultra HNIs, by Loveleen Anand.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/theme/theme.css">
+<link rel="stylesheet" href="../assets/css/theme/components.css">
+</head>
+<body>
+
+<div id="prog" aria-hidden="true"></div>
+
+<nav class="top" aria-label="Primary">
+<div class="wrap">
+<a href="../index.html#selected-work" class="back-top"><span aria-hidden="true">←</span> Back to portfolio</a>
+<div class="navl"><a href="#objective">Objective</a><a href="#purpose">Purpose</a><a href="#new-app">Solution</a><a href="#impact">Impact</a><a href="#live">Live</a></div>
+</div>
+</nav>
+<header id="top" class="hero">
+<svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 0c3 26 10 38 50 50-40 12-47 24-50 50-3-26-10-38-50-50C40 38 47 26 50 0z"/></svg>
+<div class="wrap">
+<p class="pill"><i></i>Product Design Case Study · Motilal Oswal Private Wealth</p>
+<h1><span class="ln"><span>PWM App</span></span><span class="ln"><span><span class="it">Revamp.</span></span></span></h1>
+<div class="hero-row">
+<p class="hero-sub rv">A complete redesign of the Private Wealth Management app for HNIs and Ultra HNIs — lighter on cognitive load, clearer in hierarchy, and now live on the App Store &amp; Play Store.</p>
+</div>
+<div class="hero-shot is-phone rv d2"><div class="ph"><img src="../assets/images/case-studies/pwm-app-revamp/portfolio-overview.jpg" alt="PWM App — Portfolio Overview"></div></div>
+<div class="meta rv">
+<div><p class="l">Platform</p><p class="v">App Store &amp; Play Store</p></div>
+<div><p class="l">Audience</p><p class="v">HNIs &amp; Ultra HNIs</p></div>
+<div><p class="l">Product Design Lead</p><p class="v">Loveleen Anand</p></div>
+<div><p class="l">Themes</p><p class="v">Light &amp; Dark</p></div>
+</div>
+</div>
+</header>
+
+<div style="overflow:hidden;padding:24px 0"><div class="mq" aria-hidden="true"><div class="mq-t" id="mq"></div></div></div>
+
+<!-- 01 OBJECTIVE -->
+<section id="objective" class="sec" aria-labelledby="s1">
+<div class="wrap">
+<div class="shead">
+<div class="rv"><p class="eyebrow">01 — Objective</p><h2 id="s1">What is <span class="it">this app?</span></h2></div>
+<div class="prose rv d2">
+<p>Private Wealth Management app is specifically designed for <b>HNIs and Ultra HNIs</b>. It serves as the primary medium to view the family portfolio — covering all family members, their holdings, and complete transaction details.</p>
+<p>Users can connect directly with their dedicated Relationship Managers. The app also features an exclusive section with curated investment strategies crafted specifically for high-net-worth clients.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 02 PURPOSE -->
+<section id="purpose" class="init" aria-labelledby="s2">
+<div class="bn" aria-hidden="true">02</div>
+<div class="wrap">
+<div class="ih">
+<div class="rv"><p class="eyebrow">02 — Purpose</p><h2 id="s2">Why was it <span class="it" style="color:var(--gold)">redesigned?</span></h2>
+<p class="lede">The previous app had significant UX flaws and unclear UI navigation. Data confirmed that 73.02% of users found the app heavy on cognitive load and UI-wise confusing — a damaging signal for a premium platform.</p>
+<p class="lede" style="margin-top:16px">HNIs and Ultra HNIs are typically time-poor. They demanded a redesign offering a fresh look and better UX that respected their time and decision-making clarity.</p></div>
+<div class="hs rv d2"><b>73%</b><span>of users found the previous app heavy on cognitive load</span></div>
+</div>
+<div class="strip-wrap">
+<div class="wall-h">
+<div class="rv"><p class="eyebrow"><span class="dot" style="background:#E5484D;animation:none"></span>Old app — before redesign</p><p style="margin-top:14px;color:#C9C5BB;font-size:18px">Dense, ambiguous, and cognitively demanding for users who value immediate clarity.</p></div>
+<div class="wall-nav rv d2"><button type="button" data-strip-prev="old" aria-label="Previous screen">←</button><button type="button" data-strip-next="old" aria-label="Next screen">→</button></div>
+</div>
+<div class="strip phone-strip" id="old" tabindex="0" aria-label="Old app screens">
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/old-app-1.jpg" alt="Old app 1"></div></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/old-app-2.jpg" alt="Old app 2"></div></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/old-app-3.jpg" alt="Old app 3"></div></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/old-app-4.jpg" alt="Old app 4"></div></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/old-app-5.jpg" alt="Old app 5"></div></figure>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 03 PROBLEMS -->
+<section id="research" class="sec" aria-labelledby="s3">
+<div class="wrap">
+<div class="shead">
+<div class="rv"><p class="eyebrow">03 — Design Research</p><h2 id="s3">Identifying <span class="it">problems.</span></h2></div>
+<p class="lede rv d2">User research, sticky-note synthesis and card sorting pointed at the same root cause: <b style="color:var(--gold)">73% of users cited cognitive overload.</b></p>
+</div>
+<ul class="ic">
+<li class="rv"><p class="tg">Problem 01</p><h3>Confusing Navigation Hierarchy</h3><p class="ds">HNIs with limited screen-time struggled to find key portfolio data quickly.</p></li>
+<li class="rv"><p class="tg">Problem 02</p><h3>Excessive Cognitive Load</h3><p class="ds">Dense, unorganised information architecture overwhelmed rather than informed.</p></li>
+<li class="rv"><p class="tg">Problem 03</p><h3>Outdated Visual Language</h3><p class="ds">UI failed to reflect the premium brand Motilal Oswal represents.</p></li>
+<li class="rv"><p class="tg">Problem 04</p><h3>Poor Feature Discoverability</h3><p class="ds">Only 42.08% of users could locate key features on first attempt.</p></li>
+</ul>
+<div class="shots c2">
+<figure class="rv"><img class="photo" src="../assets/images/case-studies/pwm-app-revamp/designer-placing-sticky-notes.jpg" alt="Designer placing sticky notes"><figcaption>Affinity mapping<small>Clustering research findings into problem themes.</small></figcaption></figure>
+<figure class="rv d2"><img class="photo" src="../assets/images/case-studies/pwm-app-revamp/card-sorting-workshop.jpg" alt="Card sorting workshop"><figcaption>Card sorting workshop<small>Rebuilding the information architecture around how HNIs think.</small></figcaption></figure>
+</div>
+</div>
+</section>
+
+<!-- 04 NEW APP -->
+<section id="new-app" class="lead" aria-labelledby="s4">
+<div class="wrap">
+<p class="when rv">04 — New updated app · Homescreen</p>
+<h3 id="s4" class="rv d1">A fresh, modern<br>experience.</h3>
+<p class="lp rv d2">Revamped with a fresh look catering to HNIs and Ultra HNIs. Designed with <strong>lesser cognitive load</strong>, improved cards, and better information hierarchy — built on the <strong>Rupiya Design System</strong>.</p>
+<div class="chips big rv d3"><span>Visually Enhanced</span><span>Lesser Cognitive Load</span><span>Improved Cards</span><span>Better Info Hierarchy</span><span>Rupiya Design System</span></div>
+<div class="phones">
+<figure class="rv"><div class="ph"><img src="../assets/images/case-studies/pwm-app-revamp/asset-allocation.jpg" alt="Asset Allocation"></div><figcaption>Asset Allocation</figcaption></figure>
+<figure class="rv d1"><div class="ph"><img src="../assets/images/case-studies/pwm-app-revamp/portfolio-overview.jpg" alt="Portfolio Overview"></div><figcaption>Portfolio Overview</figcaption></figure>
+<figure class="rv d2"><div class="ph"><img src="../assets/images/case-studies/pwm-app-revamp/investment-offerings.jpg" alt="Investment Offerings"></div><figcaption>Investment Offerings</figcaption></figure>
+</div>
+</div>
+</section>
+
+<!-- 05 ANALYSIS -->
+<section id="analysis" class="sec" aria-labelledby="s5">
+<div class="wrap">
+<div class="shead">
+<div class="rv"><p class="eyebrow">05 — Portfolio Analysis Screen</p><h2 id="s5">Comparison &amp; <span class="it">deep insight.</span></h2></div>
+<p class="lede rv d2">Family-level analysis, member comparison, asset allocation and fund overlap. Hover a screen to scroll through it.</p>
+</div>
+<div class="phones">
+<figure class="rv"><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/analysis-overview.jpg" alt="Analysis overview"></div><figcaption>Analysis overview</figcaption></figure>
+<figure class="rv d1"><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/comparison-members-table.jpg" alt="Comparison members table"></div><figcaption>Members comparison</figcaption></figure>
+<figure class="rv d2"><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/asset-allocation-breakdown.jpg" alt="Asset allocation breakdown"></div><figcaption>Asset allocation breakdown</figcaption></figure>
+<figure class="rv d3"><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/amc-exposure-and-fund-overlap.jpg" alt="AMC Exposure and Fund Overlap"></div><figcaption>AMC exposure &amp; fund overlap</figcaption></figure>
+</div>
+</div>
+</section>
+
+<!-- 06 EXCLUSIVES -->
+<section id="exclusives" class="wall" aria-labelledby="s6">
+<div class="wrap wall-h">
+<div class="rv"><p class="eyebrow">06 — Curated Strategies &amp; PMS</p><h3 id="s6" style="margin-top:18px">Exclusives, PMS &amp; <span class="it" style="color:var(--gold)">sector allocation.</span></h3><p>Curated investment strategies crafted specifically for high-net-worth clients, plus more app screens.</p></div>
+<div class="wall-nav rv d2"><button type="button" data-strip-prev="excl" aria-label="Previous screen">←</button><button type="button" data-strip-next="excl" aria-label="Next screen">→</button></div>
+</div>
+<div class="strip phone-strip" id="excl" tabindex="0" aria-label="Exclusives and more app screens">
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/screen.jpg" alt="Exclusives screen"></div></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/screen-5.jpg" alt="PMS screen"></div></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/screen-6.jpg" alt="Sector allocation screen"></div></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/screen-7.jpg" alt="Strategy screen"></div></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/screen-1.jpg" alt="App screen 1"></div></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/screen-2.jpg" alt="App screen 2"></div></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/screen-3.jpg" alt="App screen 3"></div></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/screen-4.jpg" alt="App screen 4"></div></figure>
+</div>
+</section>
+
+<!-- 07 IMPACT -->
+<section id="impact" class="imp" aria-labelledby="s7">
+<div class="wrap">
+<div class="split" style="margin-top:0">
+<div class="rv"><p class="eyebrow">07 — Impact</p><h2 id="s7">The numbers <span class="it">after launch.</span></h2>
+<p style="margin-top:28px;font-size:clamp(17px,1.4vw,20px);color:#3A362E;max-width:520px">The revised app received drastic positive user responses. Data collected within one month of launch showed transformative improvement across all key UX metrics.</p>
+<div class="big-rating"><span class="from">4.2</span><span class="arrow">→</span><span>5.0</span></div>
+<p class="stars">★★★★★</p><p style="margin-top:6px;font-weight:600;color:#3A362E">App Store rating</p></div>
+<ul class="bars">
+<li class="rv"><div class="top"><span class="nm">App Navigation</span><span class="val">32% → 88%<b>+56 pts</b></span></div><div class="track"><div class="fill" style="--w:88%"></div></div></li>
+<li class="rv d1"><div class="top"><span class="nm">Overall Experience</span><span class="val">33% → 92%<b>+59 pts</b></span></div><div class="track"><div class="fill" style="--w:92%"></div></div></li>
+<li class="rv d2"><div class="top"><span class="nm">Interface Clarity</span><span class="val">38% → 95%<b>+57 pts</b></span></div><div class="track"><div class="fill" style="--w:95%"></div></div></li>
+<li class="rv d3"><div class="top"><span class="nm">Cognitive Load <small>(reduced)</small></span><span class="val">74% → 20%<b>−54 pts</b></span></div><div class="track"><div class="fill" style="--w:20%"></div></div></li>
+<li class="rv d4"><div class="top"><span class="nm">Feature Visibility</span><span class="val">42% → 91%<b>+49 pts</b></span></div><div class="track"><div class="fill" style="--w:91%"></div></div></li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- 08 DARK THEME -->
+<section id="dark" class="wall" style="padding-top:clamp(90px,11vw,170px)" aria-labelledby="s8">
+<div class="wrap wall-h">
+<div class="rv"><p class="eyebrow">08 — Dark Theme</p><h3 id="s8" style="margin-top:18px">Dark mode — built for <span class="it" style="color:var(--gold)">night clarity.</span></h3></div>
+<div class="wall-nav rv d2"><button type="button" data-strip-prev="darkstrip" aria-label="Previous screen">←</button><button type="button" data-strip-next="darkstrip" aria-label="Next screen">→</button></div>
+</div>
+<div class="strip phone-strip" id="darkstrip" tabindex="0" aria-label="Dark theme screens">
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/dark-home.jpg" alt="Dark home"></div><figcaption>Home</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/dark-asset-allocation.jpg" alt="Dark asset allocation"></div><figcaption>Asset allocation</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/dark-mopw.jpg" alt="Dark MOPW"></div><figcaption>MOPW</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/dark-product-allocation.jpg" alt="Dark product allocation"></div><figcaption>Product allocation</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/dark-amc-allocation.jpg" alt="Dark AMC allocation"></div><figcaption>AMC allocation</figcaption></figure>
+<figure><div class="ph"><img loading="lazy" src="../assets/images/case-studies/pwm-app-revamp/dark-exclusives.jpg" alt="Dark exclusives"></div><figcaption>Exclusives</figcaption></figure>
+</div>
+</section>
+
+<!-- LIVE -->
+<footer id="live" class="foot">
+<div class="wrap">
+<p class="eyebrow rv"><span class="dot"></span>Live now</p>
+<h2 class="rv d1">Now available on<br><span class="g">App Store &amp; <span class="it">Play Store.</span></span></h2>
+<p class="fp rv d2">The redesigned Motilal Oswal Private Wealth app is live. Download it and experience the difference.</p>
+<div class="stats rv d3"><div><b>5.0 ★</b><span>App Store rating</span></div><div><b>5.0 ★</b><span>Play Store rating</span></div><div><b>HNIs</b><span>Audience</span></div></div>
+<div class="ctas rv d3">
+<a class="btn p" href="mailto:imla1112work@gmail.com">Let's talk · imla1112work@gmail.com</a>
+<a class="btn s" href="#top">Back to top</a>
+</div>
+<a class="next-cs rv" href="client-360-panel.html"><div><p class="k">Next case study</p><p class="t">Client 360 Panel</p></div><span class="ar" aria-hidden="true">→</span></a>
+<p class="sig">PWM App Revamp — Loveleen Anand · Product Design Lead · Motilal Oswal Private Wealth</p>
+</div>
+</footer>
+
+<script src="../src/core/namespace.js"></script>
+<script src="../src/core/page-effects.js"></script>
+<script src="../src/viewmodels/case-studies/pwm-app-revamp.viewmodel.js"></script>
+</body>
+</html>
