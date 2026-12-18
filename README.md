@@ -60,4 +60,3 @@ theme's sections: `.hero` → marquee → `.sec` / `.init` / `.lead` / `.imp` / 
 Add `class="rv"` to anything that should animate in. Then add the page to `case-studies.model.js`.
 
 `_to_delete/` holds superseded files (old per-page CSS etc.). Safe to delete.
-# loveleenanand.github.io

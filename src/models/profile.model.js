@@ -14,7 +14,7 @@
       behance: 'https://www.behance.net/youidesign_leen',
     },
     // Portrait from the previous portfolio. If it can't load, the fallback is shown instead.
-    photo: 'https://www.figma.com/api/mcp/asset/25be22c7-83a3-45a2-b438-dc14df8f4c63',
+    photo: 'assets/images/home/profile.webp',
     photoFallback: 'assets/images/case-studies/riise-initiatives-2026/loveleen-sketching-riise-home-screen-ideas-on-pape.webp',
     resumePdf: 'assets/docs/loveleen-anand-resume-2026.pdf',
     copyrightYear: 2026,
@@ -39,12 +39,12 @@
 
     about: {
       photos: [
-        'https://www.figma.com/api/mcp/asset/1c7b9805-d7e0-4e14-873c-7f0185234a5b',
-        'https://www.figma.com/api/mcp/asset/de6f131f-37b2-4b7a-94c9-2e5a33bba6f9',
-        'https://www.figma.com/api/mcp/asset/fced69b1-588a-4a66-bc5e-9ec7d7bcc0cf',
-        'https://www.figma.com/api/mcp/asset/8c01db3b-e298-4fe8-b07f-f590fd1c9197',
-        'https://www.figma.com/api/mcp/asset/8958556a-4efc-42e0-96cc-b23cb18204ac',
-        'https://www.figma.com/api/mcp/asset/59a7ea4f-93bb-4921-bc60-4770688f708c',
+        'assets/images/about/about-01.webp',
+        'assets/images/about/about-02.webp',
+        'assets/images/about/about-03.webp',
+        'assets/images/about/about-04.webp',
+        'assets/images/about/about-05.webp',
+        'assets/images/about/about-06.webp',
       ],
       paragraphs: [
         "This space is a little collection of the things I love — from nature's beauty 🌿 to city chaos 🚇, from quiet moments 🎧 to food comas 🍜. Welcome to my world! Every month or two, I hit pause on the 9-to-5 ⏸️ and hit the road instead — chasing new cities 🗺️, cultures 🌍, and conversations ☕. I'm the kind of person who'll hike a mountain 🏞️ just to find the perfect sunset shot 🌅… and then hunt down the best street food right after (spoiler: I'm a Delhiite, so being a foodie is basically in my DNA 😉).",
